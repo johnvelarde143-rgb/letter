@@ -302,6 +302,7 @@ function App() {
             <p className="eyebrow">just between us</p>
             <h1 id="pin-title">Our <em>Love Story</em></h1>
             <p className="password-description">Please enter your 6-digit PIN to continue.</p>
+            <p className="password-clue">Think of the day our story began ♡</p>
             <form
               className="password-form"
               onSubmit={submitPin}

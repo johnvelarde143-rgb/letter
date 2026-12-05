@@ -1350,10 +1350,18 @@ footer {
 }
 
 .password-description {
-  margin: 16px 0 28px;
+  margin: 16px 0 5px;
   color: var(--muted);
   font-size: 14px;
   line-height: 1.8;
+}
+
+.password-clue {
+  margin: 0 0 24px;
+  color: var(--gold-bright);
+  font-size: 11px;
+  letter-spacing: .03em;
+  opacity: .8;
 }
 
 .password-form {
